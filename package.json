@@ -15,7 +15,11 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx nodemon index.js",
+    "jahid": "npx nodemon index.js",
+    "hero": "npx nodemon index.js",
+    "start": "npx nodemon index.js"
   },
   "dependencies": {
     "express": "^5.3.0"
