@@ -1,0 +1,21 @@
+import express from 'express'
+const app = express()
+const port = 2005
+const __dirname = import.meta.dirname
+
+app.get('/', (req, res) => {
+    console.log('http://localhost:2005/')
+    res.send('<h1 align="center" style="color:red;">Hello, World</h1>')
+})
+
+app.get('/home', (req, res) => {
+    res.sendFile(__dirname + '/demo.html')
+})
+
+app.get('/about', (req, res) => {
+    res.sendFile(__dirname + '/about.html')
+})
+
+app.listen(port, (req, res) => {
+    console.log('Server is running on http://localhost:${port}')
+})
